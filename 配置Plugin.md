@@ -2,7 +2,7 @@
 
 默认值：`"/yz/v3/mcqq"`
 
-- WebSocket 服务器路由地址，如在MC端配置文件填写： "ws://127.0.0.1:9090/yz/v3/mcqq"
+- WebSocket 服务器路由地址，如在MC端配置文件填写： `ws://127.0.0.1:9090/yz/v3/mcqq`
 
   ```yaml 
   mc_qq_ws_url: /yz/v3/mcqq
@@ -14,7 +14,7 @@
 
 默认值：`9090`
 
-- WebSocket 服务器端口，如在MC端配置文件填写： "ws://127.0.0.1:9090/yz/v3/mcqq"
+- WebSocket 服务器端口，如在MC端配置文件填写： `ws://127.0.0.1:9090/yz/v3/mcqq`
 
   ```yaml 
   mc_qq_ws_port: 9090
