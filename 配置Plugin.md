@@ -1,4 +1,4 @@
-## **该配置文件在`mc-plugin\config\config\config.yaml`中**
+该配置文件在`mc-plugin\config\config\config.yaml`中
 
 ### WebSocket 路由地址
 
