@@ -1,3 +1,5 @@
+该配置文件在`\plugins\MC_QQ\config.yml`中
+
 ## 是否启用插件
 
   ```yaml 
