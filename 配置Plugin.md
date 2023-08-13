@@ -1,3 +1,5 @@
+## **该配置文件在`mc-plugin\config\config\config.yaml`中**
+
 ### WebSocket 路由地址
 
 默认值：`"/yz/v3/mcqq"`
