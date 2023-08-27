@@ -51,6 +51,7 @@
 
 
 ### Rcon 地址
+**如果机器人与服务器不在同一电脑上，请填写Minecraft服务器的公网IP**
 
 默认值：`"127.0.0.1"`
 
@@ -63,6 +64,7 @@
 ---
 
 ### Rcon 端口
+**是你Minecraft端server.properties文件中rcon.port项填写的端口，不是你Minecraft服务器的端口号**
 
 默认值：`25575`
 
@@ -75,6 +77,7 @@
 ---
 
 ### Rcon 密码
+**是你Minecraft端server.properties文件中rcon.password项填写的密码**
 
 默认值：`"password"`
 
