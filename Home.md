@@ -4,7 +4,7 @@
 
 - 项目地址：[CikeyQi/mc-plugin](https://github.com/CikeyQi/mc-plugin)
 
-
+**Minecraft端与Yunzai端均需要公网IP，Yunzai端需要占用一个端口做ws服务端口，Minecraft端需要一个端口做rcon服务端口，必须满足条件才能互通**
 
 ## 功能
 
