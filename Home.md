@@ -32,9 +32,9 @@
 
 |                         网络模式                         |                对应教程                 |                             备注                             |
 | :------------------------------------------------------: | :-------------------------------------: | :----------------------------------------------------------: |
-| 机器人服务器与 Minecraft 服务器在同一电脑上或同一内网中  |   [本地模式配置文档](./Localhost.md)    | 使用容器（TRSS Script 等）部署的可能会出现网络隔离的情况，请自行解决网络问题 |
-|                  机器人服务器有公网 IP                   | [反向 WebSocket 配置文档](./Reverse.md) |     至少开放一个端口，无法使用 Rcon 功能（无法使用命令）     |
-|                Minecraft 服务器有公网 IP                 | [正向 WebSocket 配置文档](./Obverse.md) |                       至少开放两个端口                       |
+| 机器人服务器与 Minecraft 服务器在同一电脑上或同一内网中  |   [本地模式配置文档](https://github.com/CikeyQi/mc-plugin/wiki/Localhost)    | 使用容器（TRSS Script 等）部署的可能会出现网络隔离的情况，请自行解决网络问题 |
+|                  机器人服务器有公网 IP                   | [反向 WebSocket 配置文档](https://github.com/CikeyQi/mc-plugin/wiki/Reverse) |     至少开放一个端口，无法使用 Rcon 功能（无法使用命令）     |
+|                Minecraft 服务器有公网 IP                 | [正向 WebSocket 配置文档](https://github.com/CikeyQi/mc-plugin/wiki/Obverse) |                       至少开放两个端口                       |
 | 机器人服务器与 Minecraft 服务器不在同一内外且均无公网 IP |                   ——                    |      自行使用内网穿透等服务，使得其中一方有公网 IP 即可      |
 
 ### 测试连接
